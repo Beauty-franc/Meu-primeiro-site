@@ -1,0 +1,32 @@
+h1 {
+background-color: pink;
+justify-content: center;
+padding: 50px;
+height: 200px;
+text-align: center;
+}
+h2 {
+    background-color: white;
+    text-align: left;
+}
+p {
+    text-align: left;
+}
+#btnCriarConta {
+    background-color: pink;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    gap: 50px;
+    margin-top: 50px;
+    
+}
+
+#btnJaTenhoConta {
+    background-color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    gap: 50px;
+    margin-top: 50px;
+}
